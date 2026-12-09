@@ -51,6 +51,7 @@ DEFAULT_RETRY_API_KEYWORDS = [
     "You exceeded your current quota",  # gemini
     "You have depleted",  # huggingface
     "Tokens per day limit exceeded",  # cerebras_openai
+    "Payment required",  # cerebras_openai
     "on tokens per day (TPD)",  # groq
     "'Your project has exceeded its spending cap",  # gemini
     "免费使用额度已用完",  # gitcode , modelscope
